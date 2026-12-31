@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Boyfriend Examination 🐈</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-decoration">🐾</div>
+    <div class="background-decoration decoration-two">🐾</div>
+    <div class="background-decoration decoration-three">♡</div>
+
+    <main class="main-container">
+
+        <!-- WELCOME SCREEN -->
+
+        <section id="welcomeScreen" class="screen active">
+
+            <div class="top-label">
+                ⚠️ OFFICIAL DUDU COUNCIL DOCUMENT ⚠️
+            </div>
+
+            <div class="cat-image">
+                <img src="hi.jpg" alt="Welcome cat">
+            </div>
+
+            <p class="eyebrow">YOU HAVE BEEN SUMMONED.</p>
+
+            <h1>
+                THE BOYFRIEND
+                <span>EXAMINATION</span>
+            </h1>
+
+            <p class="description">
+                A Scientifically Designed Test For Boyfriends,
+                Trusted By the Council of Cats.
+            </p>
+
+            <div class="warning-box">
+                <p>🐈 IMPORTANT INSTRUCTIONS</p>
+                <ul>
+                    <li>No cheating.</li>
+                    <li>No asking your girlfriend for help.</li>
+                    <li>All answers will be judged.</li>
+                    <li>The cats are watching you.</li>
+                </ul>
+            </div>
+
+            <div class="name-entry">
+                <label for="boyfriendName">
+                    IDENTIFY YOURSELF, SUSPECT:
+                </label>
+
+                <input
+                    type="text"
+                    id="boyfriendName"
+                    placeholder="Your name here..."
+                    maxlength="40"
+                    autocomplete="name"
+                >
+            </div>
+
+            <button id="startButton" class="main-button">
+                ENTER THE EXAMINATION →
+            </button>
+
+            <p class="tiny-text">
+                Made with Freaky intentions and lots of love ♡
+            </p>
+
+        </section>
+
+
+        <!-- QUIZ SCREEN -->
+
+        <section id="quizScreen" class="screen">
+
+            <div class="quiz-header">
+
+                <div class="top-label">
+                    🐾 BOYFRIEND ASSESSMENT IN PROGRESS
+                </div>
+
+                <div class="quiz-info">
+                    <span id="questionNumber">QUESTION 01/10</span>
+                    <span id="scoreDisplay">SCORE: 0</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-fill"></div>
+                </div>
+
+            </div>
+
+            <div class="question-card">
+
+                <div class="cat-image question-cat">
+                    <img id="questionCat"
+                         src="think.jpg"
+                         alt="Thinking cat">
+                </div>
+
+                <p class="question-label">
+                    THE CAT COUNCIL ASKS:
+                </p>
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+                <div id="answersContainer" class="answers-container">
+                    <!-- Answers are added by JavaScript -->
+                </div>
+
+                <div id="feedback" class="feedback"></div>
+
+                <button id="nextButton" class="main-button" disabled>
+                    NEXT QUESTION →
+                </button>
+
+            </div>
+
+            <p class="tiny-text">
+                Remember: your girlfriend may or may not be judging you. She Is!!!
+            </p>
+
+        </section>
+
+
+        <!-- RESULT SCREEN -->
+
+        <section id="resultScreen" class="screen">
+
+            <div class="top-label">
+                🏆 OFFICIAL CAT COUNCIL VERDICT
+            </div>
+
+            <div class="cat-image result-cat">
+                <img id="resultCat"
+                     src="COMPLETE.jpg"
+                     alt="Final cat reaction">
+            </div>
+
+            <p class="eyebrow">
+                THE RESULTS ARE IN.
+            </p>
+
+            <h1 id="resultTitle">
+                EXAMINATION COMPLETE
+            </h1>
+
+            <div class="score-circle">
+                <span id="finalScore">0/10</span>
+                <small>YOUR SCORE</small>
+            </div>
+
+            <h2 id="resultMessage">
+                The cats are reviewing your performance...
+            </h2>
+
+            <div class="certificate">
+
+                <p class="certificate-small">
+                    OFFICIAL CERTIFICATE OF
+                </p>
+
+                <h2 id="certificateTitle">
+                    BOYFRIEND EVALUATION
+                </h2>
+
+                <p>
+                    Awarded to:
+                </p>
+
+                <h3 id="certificateName">
+                    MYSTERY SUSPECT
+                </h3>
+
+                <p id="certificateDescription">
+                    For surviving the examination.
+                </p>
+
+                <img src="certificste cat.png"
+                     alt="Certificate cat"
+                     class="certificate-cat">
+
+                <p class="signature">
+                    Signed, The Cat Council ♡
+                </p>
+
+            </div>
+
+            <p id="submissionStatus" class="submission-status">
+                Preparing your official evaluation...
+            </p>
+
+            <button id="restartButton" class="main-button">
+                RETAKE THE EXAMINATION ↻
+            </button>
+
+            <p class="tiny-text">
+                This examination is legally binding in cat court.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
